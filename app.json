@@ -1,15 +1,17 @@
 {
   "expo": {
-    "name": "callbreak-game",
-    "slug": "callbreak-game",
+    "name": "Minus Card Game",
+    "slug": "minus-cardgame",
     "version": "1.0.0",
-    "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "orientation": "landscape",
+    "icon": "./assets/icon_v2.png",
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true
     },
     "android": {
+      "package": "com.mukuljangra.minuscardgame.app",
+      "googleServicesFile": "./google-services.json",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -19,7 +21,31 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "name": "Minus Card Game",
+      "shortName": "MinusCard",
+      "themeColor": "#0d4a24",
+      "backgroundColor": "#0d4a24",
+      "orientation": "landscape",
+      "display": "standalone",
+      "favicon": "./assets/icon_v2.png"
+    },
+    "plugins": [
+      "@react-native-google-signin/google-signin",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FCFDFD",
+          "image": "./assets/splash.png",
+          "imageWidth": 300,
+          "resizeMode": "contain"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "2a6d9cd5-870f-4bf5-ae15-844eaf50a30f"
+      }
+    },
+    "owner": "mukul2021"
   }
 }

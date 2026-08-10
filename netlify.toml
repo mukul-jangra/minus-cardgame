@@ -1,0 +1,11 @@
+[build]
+  command = "npx expo export --platform web && node scripts/postbuild-pwa.mjs"
+  publish = "dist"
+
+[build.environment]
+  EXPO_USE_STATIC = "1"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
